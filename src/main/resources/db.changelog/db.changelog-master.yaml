@@ -1,0 +1,12 @@
+databaseChangeLog:
+   - include:
+         file: migration/001-schema.sql
+         reactiveToChangeLogFile: true
+
+   - include:
+         file: migration/002-schema.sql
+         reactiveToChangeLogFile: true
+
+   - include:
+         file: migration/data.sql
+         reactiveToChangeLogFile: true
